@@ -19,20 +19,18 @@ class TodoTile extends StatefulWidget {
 }
 
 class TodoTileState extends State<TodoTile> {
- // bool isDone = false;
+  // bool isDone = false;
 
   @override
   void initState() {
     // TODO: implement initState
     super.initState();
-    
   }
+
   @override
   Widget build(BuildContext context) {
     return Container(
-      constraints: const BoxConstraints(
-        minHeight: 90,
-      ),
+      constraints: const BoxConstraints(minHeight: 90),
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
         color: const Color(0xFF0A72FF),
@@ -50,40 +48,40 @@ class TodoTileState extends State<TodoTile> {
           const SizedBox(width: 8),
 
           Expanded(
-  child: SizedBox(
-    height: 60,
-    child: Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Expanded(
-          child: Center(
-            child: Align(
-              alignment: Alignment.centerLeft,
-              child: Text(
-                widget.title,
-                style: const TextStyle(
-                  color: Colors.white,
-                  fontSize: 16,
-                ),
+            child: SizedBox(
+              height: 60,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Expanded(
+                    child: Center(
+                      child: Align(
+                        alignment: Alignment.centerLeft,
+                        child: Text(
+                          widget.title,
+                          style: const TextStyle(
+                            color: Colors.white,
+                            fontSize: 16,
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+
+                  Align(
+                    alignment: Alignment.bottomRight,
+                    child: Text(
+                      (widget.date),
+                      style: const TextStyle(
+                        color: Colors.white70,
+                        fontSize: 12,
+                      ),
+                    ),
+                  ),
+                ],
               ),
             ),
           ),
-        ),
-
-        Align(
-          alignment: Alignment.bottomRight,
-          child: Text(
-            (widget.date),
-            style: const TextStyle(
-              color: Colors.white70,
-              fontSize: 12,
-            ),
-          ),
-        ),
-      ],
-    ),
-  ),
-)
         ],
       ),
     );

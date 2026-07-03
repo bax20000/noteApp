@@ -1,13 +1,11 @@
-
 import 'package:flutter/material.dart';
-import 'package:todo_list_06flu/add/add_page.dart';
 
 class MyHomePage extends StatefulWidget {
   const MyHomePage({super.key, required this.title});
 
   final String title;
 
-//выделить память для экрана
+  //выделить память для экрана
   @override
   State<MyHomePage> createState() => _MyHomePageState();
 }
@@ -61,13 +59,6 @@ class _MyHomePageState extends State<MyHomePage> {
     );
   }
 
-  void _navigateToAddPage() async {
-    final result = await Navigator.of(context).push(MaterialPageRoute(builder: (_) => AddPage()));
-    if (result != null) {
-      print("Текст задачи: $result");
-    }
-  }
-
   @override
   void deactivate() {
     // TODO: implement deactivate
@@ -83,5 +74,4 @@ class _MyHomePageState extends State<MyHomePage> {
     //останавливать таймеры, либо анимации
     //stream - подписки
   }
-
 }
